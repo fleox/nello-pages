@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Generates the Nello legal pages (static HTML) into the site root.
+"""Generates the Nello website (static HTML) into the site root.
 
-Text lives in one module per language (en.py, fr.py, de.py, es.py, it.py, ptbr.py).
-Run: python3 tools/build.py
+- /<lang>/            landing (promo) page: text in promo_<lang>.py, layout in landing.py
+- /<lang>/<page>/     legal pages: text in <lang>.py (en.py, fr.py, de.py, es.py, it.py, ptbr.py)
+Images come from tools/images.py (assets/img/). Run: python3 tools/build.py
 """
 import html, importlib, os, sys
 
@@ -13,8 +14,17 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 LANGS = ["en", "fr", "de", "es", "it", "ptbr"]
 PAGES = ["privacy", "terms", "support", "legal"]
 
+# The App Store product page. None while the app is not live: the landing pages
+# then show a "Coming soon to the App Store" pill (no badge, no link). Once live,
+# set it to "https://apps.apple.com/app/id<APPLE ID>" (App Store Connect › App
+# Information › Apple ID) and rebuild: the official badge and link appear.
+APP_STORE_URL = None
+
 mods = {m: importlib.import_module(m) for m in LANGS}
 L = [mods[m].L for m in LANGS]
+PROMO = {mods[m].L["dir"]: importlib.import_module("promo_" + m).P for m in LANGS}
+import landing
+OG_LOCALE = {"en": "en_US", "fr": "fr_FR", "de": "de_DE", "es": "es_ES", "it": "it_IT", "pt-br": "pt_BR"}
 
 
 def alternates(page):
@@ -27,7 +37,7 @@ def alternates(page):
     return "\n  ".join(out)
 
 
-def head(l, title, desc, page, depth):
+def head(l, title, desc, page, depth, extra=""):
     up = "../" * depth
     path = f"{page}/" if page else ""
     return f"""<!doctype html>
@@ -45,7 +55,7 @@ def head(l, title, desc, page, depth):
   {alternates(page)}
   <link rel="icon" type="image/png" href="{up}assets/favicon-64.png">
   <link rel="apple-touch-icon" href="{up}assets/apple-touch-icon.png">
-  <link rel="stylesheet" href="{up}assets/style.css">
+  <link rel="stylesheet" href="{up}assets/style.css">{extra}
 </head>"""
 
 
@@ -110,19 +120,32 @@ def write(path, text):
         f.write(text)
 
 
+def og(l, p):
+    url = f"{BASE}{l['dir']}/"
+    img = f"{BASE}assets/img/{l['dir']}/og.jpg"
+    others = "".join(f'\n  <meta property="og:locale:alternate" content="{OG_LOCALE[o["dir"]]}">' for o in L if o is not l)
+    e = html.escape
+    return f"""
+  <link rel="preload" as="image" href="../assets/img/{l['dir']}/today.webp" fetchpriority="high">
+  <link rel="stylesheet" href="../assets/promo.css">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Nello">
+  <meta property="og:title" content="{e(p['og_title'])}">
+  <meta property="og:description" content="{e(p['og_desc'])}">
+  <meta property="og:url" content="{url}">
+  <meta property="og:image" content="{img}">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{e(p['og_title'])}">
+  <meta property="og:locale" content="{OG_LOCALE[l['dir']]}">{others}
+  <meta name="twitter:card" content="summary_large_image">"""
+
+
 for l in L:
-    # Language hub
-    cards = "".join(
-        f'<li><a class="card" href="{p}/"><span class="card-title">{l["nav"][p]}</span><p>{l["blurb"][p]}</p></a></li>'
-        for p in PAGES)
-    page = head(l, f"Nello · {l['hub_title']}", l["hub_desc"], "", 1) + header(l, "", 1) + f"""
-<main id="main" class="wrap">
-<h1>{l['hub_title']}</h1>
-<p class="lead">{l['hub_lead']}</p>
-<ul class="cards">{cards}</ul>
-</main>
-""" + footer(l, 1)
-    write(f"{OUT}/{l['dir']}/index.html", page)
+    # Landing (promo) page = language hub
+    p = PROMO[l["dir"]]
+    h = head(l, p["title"], p["desc"], "", 1, og(l, p))
+    write(f"{OUT}/{l['dir']}/index.html", landing.page(l, p, L, h, APP_STORE_URL))
 
     for p in PAGES:
         t = l["pages"][p]
@@ -140,15 +163,15 @@ for l in L:
 # Root: redirect to the browser language, list every language.
 langs = "".join(
     f'<li><a class="card" href="{l["dir"]}/" hreflang="{l["hreflang"]}" lang="{l["hreflang"]}"><span class="card-title">{l["name"]}</span><p>'
-    + " · ".join(f'<span>{l["nav"][p]}</span>' for p in PAGES) + "</p></a></li>"
+    + html.escape(PROMO[l["dir"]]["eyebrow"]) + "</p></a></li>"
     for l in L)
 root = f"""<!doctype html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nello · Legal and support</title>
-  <meta name="description" content="Privacy policy, terms of use, support and legal notice of the Nello app.">
+  <title>Nello: Brain Games for iPhone and iPad</title>
+  <meta name="description" content="Nello: 58 smart games that train memory, attention, logic and five more abilities. Choose your language.">
   <meta name="color-scheme" content="light dark">
   <meta name="referrer" content="no-referrer">
   <link rel="canonical" href="{BASE}">
@@ -175,7 +198,7 @@ root = f"""<!doctype html>
   </div>
 </header>
 <main id="main" class="wrap">
-<h1>Legal and support</h1>
+<h1>Nello: Brain Games</h1>
 <p class="lead">Choose your language.</p>
 <ul class="cards">{langs}</ul>
 </main>
@@ -184,13 +207,13 @@ root = f"""<!doctype html>
 """
 write(f"{OUT}/index.html", root)
 
-notfound = root.replace("<title>Nello · Legal and support</title>", "<title>Nello · Page not found</title>")
+notfound = root.replace("<title>Nello: Brain Games for iPhone and iPad</title>", "<title>Nello · Page not found</title>")
 notfound = notfound.split("<script>")[0] + "</head>" + notfound.split("</head>", 1)[1]
 notfound = notfound.replace('<link rel="canonical" href="' + BASE + '">', "").replace(alternates(""), "")
 notfound = notfound.replace('href="assets/', 'href="/nello-pages/assets/').replace('src="assets/', 'src="/nello-pages/assets/')
 for l in L:
     notfound = notfound.replace(f'href="{l["dir"]}/"', f'href="/nello-pages/{l["dir"]}/"')
-notfound = notfound.replace("<h1>Legal and support</h1>\n<p class=\"lead\">Choose your language.</p>",
+notfound = notfound.replace("<h1>Nello: Brain Games</h1>\n<p class=\"lead\">Choose your language.</p>",
                             "<h1>Page not found</h1>\n<p class=\"lead\">This page does not exist. Choose your language:</p>")
 write(f"{OUT}/404.html", notfound)
 print("ok")
