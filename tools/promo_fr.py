@@ -2,8 +2,8 @@
 # texts (metadata-fr-FR.md). No health claims.
 
 P = {
-    "title": "Nello : jeux de réflexion pour iPhone et iPad · Mémoire, attention, logique",
-    "desc": "58 jeux malins qui entraînent 8 aptitudes en 10 minutes environ par jour, avec des mesures honnêtes. Gratuit chaque jour ; un seul achat pour toujours. Sans abonnement, sans pub, sans pistage.",
+    "title": "Nello : 58 jeux de réflexion pour iPhone et iPad",
+    "desc": "58 jeux malins pour entraîner mémoire, attention, logique et 5 autres aptitudes en 10 minutes par jour. Gratuit chaque jour, sans abonnement, sans pub.",
     "og_title": "Nello : jeux de réflexion",
     "og_desc": "58 jeux malins, 8 aptitudes, environ 10 minutes par jour. Un seul achat, pour toujours : sans abonnement, sans pub, sans pistage.",
     "nav_label": "Principal",

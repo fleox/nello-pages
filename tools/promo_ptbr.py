@@ -2,8 +2,8 @@
 # the App Store texts (metadata-pt-BR.md). No health claims.
 
 P = {
-    "title": "Nello: jogos mentais para iPhone e iPad · Memória, atenção e lógica",
-    "desc": "58 jogos inteligentes que treinam 8 habilidades em cerca de 10 minutos por dia, com medições honestas. Grátis todo dia; um único pagamento para sempre. Sem assinatura, sem anúncios, sem rastreio.",
+    "title": "Nello: 58 jogos mentais para iPhone e iPad",
+    "desc": "58 jogos que treinam memória, atenção, lógica e mais 5 habilidades em cerca de 10 minutos por dia. Grátis todo dia, sem assinatura, sem anúncios.",
     "og_title": "Nello: jogos mentais",
     "og_desc": "58 jogos inteligentes, 8 habilidades, cerca de 10 minutos por dia. Pague uma vez, jogue para sempre: sem assinatura, sem anúncios, sem rastreio.",
     "nav_label": "Principal",

@@ -9,7 +9,8 @@
 
 Run from the repository root:
   python3 tools/images.py                 # everything
-  python3 tools/images.py --screens-only  # only the app screens
+  python3 tools/images.py --screens-only  # only the app screens (+ OG cards)
+  python3 tools/images.py --icons-only    # only the favicons and app icons
 Options:
   --raw DIR   folder holding <capture-lang>/<NN-name>.png
               (default: ../ios-brain-games/build/store-media/raw/iphone)
@@ -119,6 +120,21 @@ def nello(app):
         webp(os.path.join(icons, f"domain-{d}.webp"), os.path.join(IMG, "domains", d + ".webp"), 128, quality=82, alpha=True)
 
 
+def icons(app):
+    """Favicons and home-screen icons from the app icon (1024 px, opaque square):
+    favicon.ico (16/32/48) at the site root, assets/favicon-16.png, favicon-32.png,
+    apple-touch-icon.png (180), icon-192.png and icon-512.png (web manifest),
+    logo-96.webp (header logo, shown at 40-48 px)."""
+    src = os.path.join(app, "Nello", "Resources", "Assets.xcassets", "AppIcon.appiconset", "AppIcon.png")
+    a = os.path.join(ROOT, "assets")
+    for size, name in [(16, "favicon-16.png"), (32, "favicon-32.png"), (180, "apple-touch-icon.png"),
+                       (192, "icon-192.png"), (512, "icon-512.png")]:
+        run("magick", src, "-resize", f"{size}x{size}", "-strip", "-define", "png:compression-level=9",
+            os.path.join(a, name))
+    run("magick", src, "-define", "icon:auto-resize=48,32,16", os.path.join(ROOT, "favicon.ico"))
+    webp(src, os.path.join(a, "logo-96.webp"), 96, quality=85)
+
+
 def og_images(app):
     """Open Graph cards, 1200 × 630 JPEG, per language: headline + app screen + Nello."""
     sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -159,13 +175,19 @@ def main():
     p.add_argument("--app", default=app_default)
     p.add_argument("--raw", default=os.path.join(app_default, "build", "store-media", "raw", "iphone"))
     p.add_argument("--screens-only", action="store_true")
+    p.add_argument("--icons-only", action="store_true")
     a = p.parse_args()
     for tool in ("magick", "cwebp"):
         if not shutil.which(tool):
             sys.exit(f"{tool} not found")
+    if a.icons_only:
+        icons(a.app)
+        print("ok")
+        return
     screens(a.raw)
     if not a.screens_only:
         nello(a.app)
+        icons(a.app)
     og_images(a.app)
     print("ok")
 

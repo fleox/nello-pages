@@ -1,0 +1,39 @@
+# Nello
+
+> Nello is a brain-training game app for iPhone, iPad and iPhone Duo by independent developer Frederic Leaux. It has 58 smart games that train and measure 8 abilities (memory, attention, flexibility, speed, logic, spatial thinking, language and math) in about 10 minutes a day. Free to download and to play every day; one optional one-time purchase (Nello Unlimited). No subscription, no ads, no tracking, no account, works offline.
+
+Key facts:
+
+- 58 games in 8 abilities, each game built on a classic task of cognitive psychology and turned into a polished 3D game.
+- 30 adaptive levels per game: the difficulty follows the player on every turn, up and down; a practice round comes first and never counts.
+- Daily programme: Nello picks 4 games for the player's goals, about 10 minutes.
+- Benchmark every four weeks: the same eight short tasks (one per ability, about 9 minutes) with the same rules and new content. The first benchmark is worth 100; later ones are shown with their margin of error, and a change is called real only when it is bigger than chance would explain.
+- Nello, the mascot, is a little purple neuron that grows over 60 levels and 8 forms, with a wardrobe of outfits. Sparks are earned for playing, never for scoring; nothing is sold for money and nothing is left to chance.
+- Price: free download; the free version includes every game, the daily programme plus 10 more minutes of play a day, and 2 benchmarks. Nello Unlimited is an optional in-app purchase paid once (Family Sharing included) that removes these limits. No subscription, no ads.
+- Privacy: no account, no sign-in, no analytics, no third-party code, no network connection; progress stays on the device. App Store privacy label: Data Not Collected.
+- Devices: iPhone and iPad with iOS/iPadOS 18 or later, including the foldable iPhone Duo (rules on one side, game on the other); portrait or landscape, light or dark.
+- Languages: English, French, German, Spanish, Italian and Portuguese (Brazil), with content written for each.
+- Coming soon to the App Store (not live yet).
+- Publisher: Frederic Leaux. Contact: frederic.leaux@gmail.com.
+- What Nello claims, and does not: it trains and measures how you do in its own games and tasks, and says so plainly. It makes no medical or health claim and does not promise effects outside its games.
+
+## Website (one landing page per language)
+
+- [English](https://nello.games/en/): Nello: 58 Brain Games for iPhone and iPad
+- [Français](https://nello.games/fr/): Nello : 58 jeux de réflexion pour iPhone et iPad
+- [Deutsch](https://nello.games/de/): Nello: 58 Gehirnjogging-Spiele für iPhone und iPad
+- [Español](https://nello.games/es/): Nello: 58 juegos mentales para iPhone y iPad
+- [Italiano](https://nello.games/it/): Nello: 58 giochi mentali per iPhone e iPad
+- [Português (Brasil)](https://nello.games/pt-br/): Nello: 58 jogos mentais para iPhone e iPad
+
+## Support and legal (English; every page exists in each language, replace /en/)
+
+- [Support](https://nello.games/en/support/): Help for the Nello app: restore a purchase, erase your data, notifications, Family Sharing, language, contact.
+- [Privacy policy](https://nello.games/en/privacy/): How the Nello app handles your information: no account, no data collected, everything stays on your device.
+- [Terms of use](https://nello.games/en/terms/): Terms of use of the Nello app: licence, Nello Unlimited purchase, no medical advice, liability, governing law.
+- [Legal notice](https://nello.games/en/legal/): Legal notice of the Nello app and website: publisher, contact and hosting.
+
+## Optional
+
+- [Full text](https://nello.games/llms-full.txt): the English landing page, FAQ, support, privacy, terms and legal notice as plain text
+- [Sitemap](https://nello.games/sitemap.xml): every page in every language

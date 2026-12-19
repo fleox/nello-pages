@@ -2,8 +2,8 @@
 # texts (metadata-de-DE.md). No health claims.
 
 P = {
-    "title": "Nello: Gehirnjogging für iPhone und iPad · Gedächtnis, Fokus & Logik",
-    "desc": "58 clevere Spiele, die 8 Fähigkeiten in rund 10 Minuten am Tag trainieren, mit ehrlichen Messungen. Jeden Tag gratis, einmal zahlen für immer. Kein Abo, keine Werbung, kein Tracking.",
+    "title": "Nello: 58 Gehirnjogging-Spiele für iPhone und iPad",
+    "desc": "58 clevere Spiele trainieren Gedächtnis, Fokus, Logik und 5 weitere Fähigkeiten in rund 10 Minuten am Tag. Täglich gratis, kein Abo, keine Werbung.",
     "og_title": "Nello: Gehirnjogging",
     "og_desc": "58 clevere Spiele, 8 Fähigkeiten, rund 10 Minuten am Tag. Einmal zahlen, für immer spielen: kein Abo, keine Werbung, kein Tracking.",
     "nav_label": "Hauptmenü",

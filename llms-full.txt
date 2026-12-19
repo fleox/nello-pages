@@ -1,0 +1,367 @@
+# Nello
+
+> Nello is a brain-training game app for iPhone, iPad and iPhone Duo by independent developer Frederic Leaux. It has 58 smart games that train and measure 8 abilities (memory, attention, flexibility, speed, logic, spatial thinking, language and math) in about 10 minutes a day. Free to download and to play every day; one optional one-time purchase (Nello Unlimited). No subscription, no ads, no tracking, no account, works offline.
+
+Key facts:
+
+- 58 games in 8 abilities, each game built on a classic task of cognitive psychology and turned into a polished 3D game.
+- 30 adaptive levels per game: the difficulty follows the player on every turn, up and down; a practice round comes first and never counts.
+- Daily programme: Nello picks 4 games for the player's goals, about 10 minutes.
+- Benchmark every four weeks: the same eight short tasks (one per ability, about 9 minutes) with the same rules and new content. The first benchmark is worth 100; later ones are shown with their margin of error, and a change is called real only when it is bigger than chance would explain.
+- Nello, the mascot, is a little purple neuron that grows over 60 levels and 8 forms, with a wardrobe of outfits. Sparks are earned for playing, never for scoring; nothing is sold for money and nothing is left to chance.
+- Price: free download; the free version includes every game, the daily programme plus 10 more minutes of play a day, and 2 benchmarks. Nello Unlimited is an optional in-app purchase paid once (Family Sharing included) that removes these limits. No subscription, no ads.
+- Privacy: no account, no sign-in, no analytics, no third-party code, no network connection; progress stays on the device. App Store privacy label: Data Not Collected.
+- Devices: iPhone and iPad with iOS/iPadOS 18 or later, including the foldable iPhone Duo (rules on one side, game on the other); portrait or landscape, light or dark.
+- Languages: English, French, German, Spanish, Italian and Portuguese (Brazil), with content written for each.
+- Coming soon to the App Store (not live yet).
+- Publisher: Frederic Leaux. Contact: frederic.leaux@gmail.com.
+- What Nello claims, and does not: it trains and measures how you do in its own games and tasks, and says so plainly. It makes no medical or health claim and does not promise effects outside its games.
+
+## Website (one landing page per language)
+
+- [English](https://nello.games/en/): Nello: 58 Brain Games for iPhone and iPad
+- [Français](https://nello.games/fr/): Nello : 58 jeux de réflexion pour iPhone et iPad
+- [Deutsch](https://nello.games/de/): Nello: 58 Gehirnjogging-Spiele für iPhone und iPad
+- [Español](https://nello.games/es/): Nello: 58 juegos mentales para iPhone y iPad
+- [Italiano](https://nello.games/it/): Nello: 58 giochi mentali per iPhone e iPad
+- [Português (Brasil)](https://nello.games/pt-br/): Nello: 58 jogos mentais para iPhone e iPad
+
+## Support and legal (English; every page exists in each language, replace /en/)
+
+- [Support](https://nello.games/en/support/): Help for the Nello app: restore a purchase, erase your data, notifications, Family Sharing, language, contact.
+- [Privacy policy](https://nello.games/en/privacy/): How the Nello app handles your information: no account, no data collected, everything stays on your device.
+- [Terms of use](https://nello.games/en/terms/): Terms of use of the Nello app: licence, Nello Unlimited purchase, no medical advice, liability, governing law.
+- [Legal notice](https://nello.games/en/legal/): Legal notice of the Nello app and website: publisher, contact and hosting.
+
+## Optional
+
+- [Full text](https://nello.games/llms-full.txt): the English landing page, FAQ, support, privacy, terms and legal notice as plain text
+- [Sitemap](https://nello.games/sitemap.xml): every page in every language
+
+
+## Landing page (English)
+
+Source: https://nello.games/en/
+
+### Smart games for every day.
+
+Beautiful games that train your memory, attention, logic and five more abilities in a few minutes a day, with honest measurement to follow your progress.
+
+Nello in numbers: 58 smart games, 8 abilities, 30 levels per game, ~10 min a day, 6 languages, 0 ads, ever.
+
+### A whole gym for your mind, built as real games.
+
+Each game starts from a classic task of cognitive psychology and turns it into a polished, glossy 3D game. Pick what you like, or let Nello choose for you.
+
+- Memory: Flash Grid, Look Back, Names & Faces, Route…
+- Attention: Spot the Difference, School of Fish, Multi-Track…
+- Flexibility: Double Rule, Hidden Rule, Towers…
+- Speed: Reflex, 1 to 25, Quick Glance…
+- Logic: Sudoku, Matrices, Color Code, Hidden Pixels…
+- Spatial: Rotation, Paper Fold, Compass, Jigsaw…
+- Language: Anagrams, Mini Crossword, Trivia, Timeline…
+- Math: Flash Math, Target, Estimate, Change…
+
+### Ten minutes a day. The right challenge, every time.
+
+- Your daily programme: Every day, Nello picks 4 games for your goals: about 10 minutes. Stop whenever you like; what is done stays done.
+- Levels that follow you: 30 levels per game. The difficulty adapts on every turn, up and down: challenging enough to keep you hooked, never frustrating. A practice round comes first, and never counts.
+- An honest benchmark: Every four weeks, the same eight tasks with the same rules and new content. You get a score with its margin of error, and Nello only calls a change real when it is bigger than chance would explain.
+
+Nello measures how you do in its games, nothing more, and says so plainly.
+
+### Meet Nello, a little neuron with big plans.
+
+Earn sparks for playing, never for scoring. Nello evolves over 60 levels, from a tiny neuron to a legend: new forms, a wardrobe to fill, badges to collect and friends to free along the way.
+
+- 60 levels and 8 forms to unlock
+- A wardrobe of hats, glasses, capes and companions
+- Nothing sold for money, nothing left to chance
+
+### Pay once. Play for good. Nothing else.
+
+- One purchase, for good: Free every day. Nello Unlimited is paid once and unlocks everything. Family Sharing included.
+- No subscription: Nothing renews, nothing to cancel, no reminder to dread.
+- No ads: Not a single banner, video or pop-up. Just the games.
+- No tracking, no account: No sign-in, no analytics. Your progress stays on your device.
+- Works offline: On a plane, in the metro, anywhere. Nothing needs the internet.
+- iPhone, iPad and iPhone Duo: On the foldable, the rules on one side and the game on the other. Portrait or landscape, light or dark.
+- 6 languages: English, French, German, Spanish, Italian and Portuguese, with content written for each.
+- Honest by design: No miracle promises. A game that trains and measures how you do in its own tasks.
+
+### Good questions, straight answers.
+
+#### Is Nello free?
+
+Yes, to download and to play every day: every game, today’s programme plus 10 more minutes of play, and 2 benchmarks. Nello Unlimited, an optional in-app purchase, removes these limits.
+
+#### Is it a subscription?
+
+No. Nello Unlimited is paid once and is yours for good, with Family Sharing. There is nothing to renew and nothing to cancel.
+
+#### What does Nello train and measure?
+
+Memory, attention, flexibility, speed, logic, spatial thinking, language and math, as you use them in its 58 games. Your level in each game follows how you play, and every four weeks the benchmark measures you on the same eight tasks. Your progress is shown honestly, with its margin of error, so you can see what has really changed.
+
+#### What is the benchmark?
+
+Every four weeks, eight short fixed tasks, one per ability, about 9 minutes in all. Your first benchmark is worth 100; later ones come with a margin of error, so you can tell a real change from chance.
+
+#### Do I need an account or an internet connection?
+
+Neither. There is no sign-in, and everything works offline. Your data stays on your device and nothing is sent to us.
+
+#### Which devices does it run on?
+
+iPhone and iPad with iOS 18 or later, including the iPhone Duo, in portrait or landscape.
+
+Nello is a game: it trains and measures how you do in its own tasks, and makes no medical claim.
+
+
+## Support (English)
+
+Source: https://nello.games/en/support/
+
+Last updated: 19 December 2026
+
+Answers to the most common questions about Nello. If yours is not here, write to us.
+
+### Purchase
+
+#### How do I restore my purchase?
+
+Open **Settings** in the app and tap **Restore Purchase**. Make sure you are signed in with the same Apple Account you used to buy Nello Unlimited. Restoring is free.
+
+#### What is the difference between the free version and Nello Unlimited?
+
+The free version gives access to every game, with today’s programme, 10 minutes of play a day and 2 benchmarks. Nello Unlimited removes these limits with a one-time payment. It is not a subscription: there is nothing to cancel.
+
+#### Can my family use my purchase?
+
+Yes. Nello Unlimited supports Family Sharing: if you have set up Family Sharing with purchase sharing turned on, members of your family group can use it on their own devices. They may need to tap **Restore Purchase** in Settings.
+
+#### How do I get a refund?
+
+Purchases are handled by Apple. You can request a refund at [reportaproblem.apple.com](https://reportaproblem.apple.com/).
+
+### Your data
+
+#### How do I erase my data?
+
+In the app, open **Settings** and tap **Erase All My Data**. Your levels, sessions and benchmarks are deleted from the device; your purchase is kept. Deleting the app also deletes all its data.
+
+#### Will I keep my results on a new iPhone?
+
+Your results are stored only on your device, never on our servers. They come with you if you set up your new device from a backup of the old one (iCloud or computer).
+
+#### Does Nello send my data anywhere?
+
+No. The app makes no network connection and collects no data. See our [privacy policy](https://nello.games/en/support/../privacy/).
+
+### Notifications
+
+#### How do I turn reminders on or off?
+
+In the app, open **Settings** and use the switches in **Reminders**: daily training, benchmark due, and the badge on the app icon. Reminders are created on your device; nothing is sent anywhere.
+
+#### I don’t receive any reminders.
+
+Notifications may be turned off for Nello in your device’s settings. In the app, tap **Allow Notifications in Settings**, or go to the iPhone Settings › Notifications › Nello. Note that you get no reminder on a day you have already trained.
+
+### Language and sound
+
+#### How do I change the language?
+
+Nello follows your device’s language: English, French, German, Spanish, Italian or Brazilian Portuguese. To use a different language for Nello only, open the iPhone Settings › Apps › Nello › Language.
+
+#### I can’t hear the voices in Cocktail Party.
+
+Check your device’s volume. The game uses the voices built into iOS for your language; you can download more voices in the iPhone Settings › Accessibility › Spoken Content › Voices.
+
+#### Is Nello a medical test?
+
+No. Nello trains and measures your performance in its own games. It is not a medical device and gives no diagnosis or medical advice.
+
+### Contact
+
+Write to us at [frederic.leaux@gmail.com](mailto:frederic.leaux@gmail.com). To help us answer quickly, please tell us your device model, its iOS version and the app version (shown in the app’s Settings), and describe what happened.
+
+
+## Privacy policy (English)
+
+Source: https://nello.games/en/privacy/
+
+Last updated: 19 December 2026
+
+This policy explains how the Nello app (the “app”) handles your information. Nello is published by Frederic Leaux (“we”, “us”).
+
+### In short
+
+- Nello has no account and asks for no name, email address or phone number.
+
+- We collect no data. The app makes no network connection: no analytics, no advertising, no tracking, no third-party code.
+
+- Your profile, results and settings are stored only on your device. You can erase them at any time.
+
+- Purchases are processed by Apple. We never see your payment details.
+
+### 1. Data we do not collect
+
+We do not collect, store on our servers, share or sell any personal data. The app contains no analytics tool, no advertising, no tracking technology and no third-party code, and it does not connect to the internet to send or receive data about you.
+
+In particular, the app does not access your location, contacts, photos, camera, microphone or health data, and does not use any advertising identifier.
+
+On the App Store, Nello’s privacy label is “Data Not Collected”.
+
+### 2. Data stored on your device
+
+To work, the app keeps the following information **only on your device**, in a single file inside the app’s private storage:
+
+- your profile, if you fill it in: the goals you choose and an age band (both optional);
+
+- your game results: levels, sessions, scores and benchmarks;
+
+- your settings (sounds, vibrations, reminders);
+
+- the progress of Nello, the app’s mascot.
+
+We have no access to this file. It is deleted when you delete the app. You can also erase it at any time in the app: **Settings › Erase All My Data**.
+
+If you back up your device to iCloud or to a computer, this file is included in that backup like the data of any other app. Backups are handled by Apple or by you, under your own settings; we have no access to them.
+
+### 3. Notifications
+
+Reminders (daily training, benchmark due) and the badge on the app icon are optional. They are **local notifications**: they are scheduled by the app on your device, and nothing is sent to us or to any server. The app asks for your permission before showing any. You can turn them off at any time in the app’s settings or in your device’s settings.
+
+### 4. Spoken words
+
+One game (Cocktail Party) plays words spoken by the voices built into iOS. The speech is generated on your device. The app does not use the microphone and does not listen to or record you.
+
+### 5. Purchases
+
+Nello offers one optional in-app purchase, Nello Unlimited. Payment is processed entirely by Apple through the App Store. We do not receive your name, your Apple Account details or your payment information: the app only receives from Apple the confirmation that the purchase was made, so that it can unlock it. Apple handles this information under its own [privacy policy](https://www.apple.com/legal/privacy/).
+
+### 6. Information provided by Apple
+
+As for any app on the App Store, Apple may provide us with aggregated statistics (for example the number of downloads and purchases) and, only if you have agreed to share analytics with app developers in your device’s settings, anonymous crash reports. This information does not identify you and is governed by Apple’s privacy policy.
+
+### 7. Children
+
+Nello is intended for a general audience. Since the app collects no data from anyone, it collects no data from children. Parents can manage purchases with Apple’s parental controls (Ask to Buy, Screen Time).
+
+### 8. Your rights
+
+Under data protection law (including the EU General Data Protection Regulation), you have rights of access, rectification, erasure, restriction, portability and objection. Because we hold no personal data about you, there is nothing for us to access, correct or delete: the data used by the app is on your device and under your control. If you have a question, you can contact us at any time. You also have the right to lodge a complaint with a data protection authority (in France, the CNIL).
+
+### 9. This website
+
+This website uses no cookies, no analytics and no tracking. It is hosted by GitHub Pages; GitHub may process technical data such as IP addresses for security and operation, under the [GitHub General Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+### 10. Changes to this policy
+
+If we change this policy, we will publish the new version on this page and update the date above. If the app ever began to collect data, we would update this policy and the App Store privacy label before that change takes effect.
+
+### 11. Contact
+
+Frederic Leaux
+Email: [frederic.leaux@gmail.com](mailto:frederic.leaux@gmail.com)
+
+
+## Terms of use (English)
+
+Source: https://nello.games/en/terms/
+
+Last updated: 19 December 2026
+
+These terms govern your use of the Nello app (the “app”), published by Frederic Leaux (“we”, “us”). By downloading or using the app, you accept them.
+
+### 1. Licence
+
+We grant you a personal, non-exclusive, non-transferable licence to use the app for non-commercial purposes on Apple devices that you own or control, as permitted by the App Store Terms and Conditions.
+
+For apps downloaded from the App Store, Apple’s [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) (standard EULA) applies. These terms complement it; if they conflict, the standard EULA prevails.
+
+### 2. Free version and Nello Unlimited
+
+The app can be downloaded for free. The free version gives access to every game, with today’s programme, up to 10 minutes of play a day and 2 benchmarks.
+
+**Nello Unlimited** is an optional in-app purchase that removes these limits. It is a **one-time payment, not a subscription**: there is no renewal and no recurring charge. The price, including applicable taxes, is shown in the App Store before you confirm.
+
+- Payment, invoicing and refunds are handled by Apple under its own terms. You can request a refund from Apple at [reportaproblem.apple.com](https://reportaproblem.apple.com/).
+
+- Your purchase is linked to your Apple Account. To use it on another device or after reinstalling the app, use **Settings › Restore Purchase**.
+
+- Erasing your data in the app does not cancel your purchase.
+
+### 3. Changes to the app
+
+We may update the app to fix problems, improve it, or add, change or remove games and features. We will keep the features you paid for with Nello Unlimited available for the lifetime of the app, in their current or an equivalent form.
+
+### 4. No medical advice
+
+Nello is a set of games. It trains and measures your performance in its own tasks; its scores, levels and benchmarks describe that performance only.
+
+The app is **not a medical device**. It does not diagnose, treat or prevent any disease or condition, and it gives no medical advice. If you have concerns about your memory, attention or any other aspect of your health, please consult a health professional.
+
+### 5. Acceptable use
+
+You agree not to copy, resell or redistribute the app, and not to decompile or reverse engineer it, except where the law expressly allows it. Please play in a safe place, and never while driving or doing anything that requires your full attention.
+
+### 6. Intellectual property
+
+The app and its content (games, texts, graphics, sounds, the Nello mascot and the Nello name) are protected by intellectual property law and belong to Frederic Leaux or their licensors. Third-party components, such as the Manrope font (SIL Open Font License), are listed in the app under Settings › Credits and Licences.
+
+### 7. Liability
+
+We take care to make the app work well, but we cannot guarantee that it will be free of errors or always available on every device.
+
+To the extent permitted by law, we are not liable for indirect damages, or for the loss of data stored on your device (for example when the app is deleted or the device is reset). Your data is stored on your device only, so we cannot recover it.
+
+Nothing in these terms limits or excludes liability that cannot be limited or excluded by law, in particular for gross negligence or wilful misconduct, nor your statutory rights as a consumer, including the legal guarantee of conformity for digital content.
+
+### 8. Changes to these terms
+
+We may update these terms, for example when the app changes. The new version will be published on this page with its date. Significant changes will apply only after they are published.
+
+### 9. Governing law
+
+These terms are governed by French law. If you are a consumer, you also keep the protection of the mandatory provisions of the law of your country of residence. In case of a dispute, please contact us first so that we can try to find an amicable solution; failing that, the dispute will be brought before the competent courts under the applicable rules.
+
+### 10. Contact
+
+Frederic Leaux
+Email: [frederic.leaux@gmail.com](mailto:frederic.leaux@gmail.com)
+
+
+## Legal notice (English)
+
+Source: https://nello.games/en/legal/
+
+Last updated: 19 December 2026
+
+### Publisher
+
+The Nello app and this website are published by:
+
+Frederic Leaux
+Email: [frederic.leaux@gmail.com](mailto:frederic.leaux@gmail.com)
+
+Publication director: Frederic Leaux
+
+### Hosting
+
+This website is hosted by GitHub, Inc. (GitHub Pages)
+88 Colin P. Kelly Jr. Street
+San Francisco, CA 94107
+USA
+[github.com](https://github.com/)
+
+The Nello app is distributed through Apple’s App Store.
+
+### Intellectual property
+
+The Nello name, the mascot, the app and the content of this website are protected by intellectual property law. Any reproduction without permission is prohibited. The Manrope font is used under the SIL Open Font License.
+
+### Personal data
+
+Neither the app nor this website collects personal data, and this website uses no cookies. See the [privacy policy](https://nello.games/en/legal/../privacy/).

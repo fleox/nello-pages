@@ -129,7 +129,7 @@ def page(l, p, langs, head_html, url):
 <a class="skip" href="#main">{l['skip']}</a>
 <header class="top">
   <div class="shell top-in">
-    <a class="brand" href="./" aria-current="page"><img src="{up}assets/icon-192.png" alt="" width="40" height="40"><span class="brand-name">Nello</span></a>
+    <a class="brand" href="./" aria-current="page"><img src="{up}assets/logo-96.webp" alt="" width="40" height="40"><span class="brand-name">Nello</span></a>
     {langmenu}
   </div>
 </header>
@@ -240,7 +240,7 @@ def page(l, p, langs, head_html, url):
 <footer class="foot">
   <div class="shell foot-in">
     <div class="foot-brand">
-      <a class="brand" href="./"><img src="{up}assets/icon-192.png" alt="" width="40" height="40" loading="lazy"><span class="brand-name">Nello</span></a>
+      <a class="brand" href="./"><img src="{up}assets/logo-96.webp" alt="" width="40" height="40" loading="lazy"><span class="brand-name">Nello</span></a>
       <p>{E(p['disclaimer'])}</p>
     </div>
     <nav aria-label="{E(p['legal_label'])}"><h2>{E(p['legal_label'])}</h2><ul>{legal}</ul></nav>

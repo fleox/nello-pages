@@ -3,8 +3,8 @@
 # in its own games, nothing more.
 
 P = {
-    "title": "Nello: Brain Games for iPhone and iPad · Train memory, focus & logic",
-    "desc": "58 smart games that train 8 abilities in about 10 minutes a day, with honest measurement. Free every day; pay once for good. No subscription, no ads, no tracking.",
+    "title": "Nello: 58 Brain Games for iPhone and iPad",
+    "desc": "58 smart games that train memory, attention, logic and 5 more abilities in about 10 minutes a day. Free daily, no subscription, no ads, no tracking.",
     "og_title": "Nello: Brain Games",
     "og_desc": "58 smart games, 8 abilities, about 10 minutes a day. Pay once, play for good: no subscription, no ads, no tracking.",
     "nav_label": "Main",

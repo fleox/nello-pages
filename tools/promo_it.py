@@ -2,8 +2,8 @@
 # texts (metadata-it.md). No health claims.
 
 P = {
-    "title": "Nello: giochi mentali per iPhone e iPad · Memoria, attenzione, logica",
-    "desc": "58 giochi intelligenti che allenano 8 abilità in circa 10 minuti al giorno, con misurazioni oneste. Gratis ogni giorno; un solo acquisto per sempre. Niente abbonamento, niente pubblicità, nessun tracciamento.",
+    "title": "Nello: 58 giochi mentali per iPhone e iPad",
+    "desc": "58 giochi che allenano memoria, attenzione, logica e altre 5 abilità in circa 10 minuti al giorno. Gratis ogni giorno, senza abbonamento né pubblicità.",
     "og_title": "Nello: giochi mentali",
     "og_desc": "58 giochi intelligenti, 8 abilità, circa 10 minuti al giorno. Paghi una volta, giochi per sempre: niente abbonamento, niente pubblicità, nessun tracciamento.",
     "nav_label": "Principale",
