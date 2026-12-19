@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nello · Legal and support</title>
+  <meta name="description" content="Privacy policy, terms of use, support and legal notice of the Nello app.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="referrer" content="no-referrer">
+  <link rel="canonical" href="https://fleox.github.io/nello-pages/">
+  <link rel="alternate" hreflang="en" href="https://fleox.github.io/nello-pages/en/">
+  <link rel="alternate" hreflang="fr" href="https://fleox.github.io/nello-pages/fr/">
+  <link rel="alternate" hreflang="de" href="https://fleox.github.io/nello-pages/de/">
+  <link rel="alternate" hreflang="es" href="https://fleox.github.io/nello-pages/es/">
+  <link rel="alternate" hreflang="it" href="https://fleox.github.io/nello-pages/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://fleox.github.io/nello-pages/pt-br/">
+  <link rel="alternate" hreflang="x-default" href="https://fleox.github.io/nello-pages/">
+  <link rel="icon" type="image/png" href="assets/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>
+    (function () {
+      var have = {en: "en", fr: "fr", de: "de", es: "es", it: "it", pt: "pt-br"};
+      var list = navigator.languages || [navigator.language || "en"];
+      for (var i = 0; i < list.length; i++) {
+        var code = String(list[i] || "").toLowerCase().split("-")[0];
+        if (have[code]) { location.replace(have[code] + "/"); return; }
+      }
+      location.replace("en/");
+    })();
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <span class="brand"><img src="assets/icon-192.png" alt="" width="48" height="48"><span class="brand-name">Nello</span></span>
+  </div>
+</header>
+<main id="main" class="wrap">
+<h1>Legal and support</h1>
+<p class="lead">Choose your language.</p>
+<ul class="cards"><li><a class="card" href="en/" hreflang="en" lang="en"><span class="card-title">English</span><p><span>Privacy</span> · <span>Terms of use</span> · <span>Support</span> · <span>Legal notice</span></p></a></li><li><a class="card" href="fr/" hreflang="fr" lang="fr"><span class="card-title">Français</span><p><span>Confidentialité</span> · <span>Conditions d’utilisation</span> · <span>Assistance</span> · <span>Mentions légales</span></p></a></li><li><a class="card" href="de/" hreflang="de" lang="de"><span class="card-title">Deutsch</span><p><span>Datenschutz</span> · <span>Nutzungsbedingungen</span> · <span>Support</span> · <span>Impressum</span></p></a></li><li><a class="card" href="es/" hreflang="es" lang="es"><span class="card-title">Español</span><p><span>Privacidad</span> · <span>Condiciones de uso</span> · <span>Soporte</span> · <span>Aviso legal</span></p></a></li><li><a class="card" href="it/" hreflang="it" lang="it"><span class="card-title">Italiano</span><p><span>Privacy</span> · <span>Condizioni d’uso</span> · <span>Assistenza</span> · <span>Note legali</span></p></a></li><li><a class="card" href="pt-br/" hreflang="pt-BR" lang="pt-BR"><span class="card-title">Português (Brasil)</span><p><span>Privacidade</span> · <span>Termos de uso</span> · <span>Suporte</span> · <span>Informações legais</span></p></a></li></ul>
+</main>
+</body>
+</html>
