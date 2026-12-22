@@ -19,7 +19,7 @@ PAGES = ["privacy", "terms", "support", "legal"]
 # App Store" pill (no badge, no link) and no Smart App Banner. Once live, set it
 # (e.g. "6712345678") and rebuild: the official badge and link, the Smart App
 # Banner meta (apple-itunes-app) and the App Store URL in the JSON-LD all appear.
-APP_STORE_ID = None
+APP_STORE_ID = "6849631638"
 APP_STORE_URL = f"https://apps.apple.com/app/id{APP_STORE_ID}" if APP_STORE_ID else None
 
 # Last significant change, ISO dates, used as <lastmod> in sitemap.xml. Change

@@ -13,7 +13,7 @@ Key facts:
 - Privacy: no account, no sign-in, no analytics, no third-party code, no network connection; progress stays on the device. App Store privacy label: Data Not Collected.
 - Devices: iPhone and iPad with iOS/iPadOS 18 or later, including the foldable iPhone Duo (rules on one side, game on the other); portrait or landscape, light or dark.
 - Languages: English, French, German, Spanish, Italian and Portuguese (Brazil), with content written for each.
-- Coming soon to the App Store (not live yet).
+- On the App Store: https://apps.apple.com/app/id6849631638
 - Publisher: Frederic Leaux. Contact: frederic.leaux@gmail.com.
 - What Nello claims, and does not: it trains and measures how you do in its own games and tasks, and says so plainly. It makes no medical or health claim and does not promise effects outside its games.
 
